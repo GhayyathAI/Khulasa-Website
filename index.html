@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b24">
+<meta name="description" content="خُلاصة، موسوعة إسلامية تعليمية مختصرة. القرآن والتفسير والعقيدة والفقه والأذكار والسنة والسيرة في تطبيق واحد.">
+<meta property="og:title" content="خُلاصة | موسوعتك الإسلامية">
+<meta property="og:description" content="العلم النافع بأسلوب واضح وتجربة سهلة.">
+<meta property="og:image" content="assets/icon.png">
+<title>خُلاصة | موسوعتك الإسلامية</title>
+<style>
+:root {
+  --green:#102b24;
+  --green2:#174638;
+  --emerald:#16845f;
+  --gold:#d9b96e;
+  --cream:#f7f5ed;
+  --ink:#20342c;
+  --muted:#68776e;
+}
+* { box-sizing:border-box }
+html { scroll-behavior:smooth }
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:1.9;
+}
+a { text-decoration:none }
+.hero {
+  position:relative;
+  overflow:hidden;
+  background:radial-gradient(ellipse at 50% 0%,#28634d 0%,var(--green) 68%);
+  color:#fff;
+  padding:28px 20px 76px;
+  text-align:center;
+}
+.nav {
+  max-width:1050px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.brand { color:#f3dfad;font-weight:bold;font-size:21px }
+.nav a:last-child {
+  color:#f3dfad;border:1px solid #8c9e8b;
+  padding:6px 15px;border-radius:30px;font-size:13px
+}
+.hero-content { max-width:760px;margin:52px auto 0 }
+.logo {
+  width:142px;height:142px;object-fit:contain;
+  border-radius:29px;
+  box-shadow:0 15px 45px #0005;
+}
+h1 { color:#f1d89c;font-size:clamp(38px,8vw,65px);margin:12px 0 0 }
+.subtitle { color:#eee6d3;font-size:clamp(17px,3vw,22px);margin:4px 0 12px }
+.intro { color:#d4ded4;max-width:610px;margin:0 auto 27px }
+.actions { display:flex;justify-content:center;flex-wrap:wrap;gap:12px }
+.btn {
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:9px;padding:13px 27px;border-radius:13px;
+  font-weight:bold;transition:.2s
+}
+.btn:hover { transform:translateY(-2px) }
+.primary { background:var(--gold);color:#182b21 }
+.secondary { border:1px solid #a9b9a9;color:white }
+.note { color:#c3d0c4;font-size:12px;margin-top:13px }
+section { max-width:1050px;margin:auto;padding:65px 20px }
+.section-title { text-align:center;margin-bottom:30px }
+.section-title h2 { font-size:29px;color:var(--green);margin:0 }
+.section-title p { color:var(--muted);margin:4px 0 }
+.features {
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px
+}
+.feature {
+ background:white;border:1px solid #e9e6d9;
+ border-radius:17px;padding:20px
+}
+.feature h3 { color:var(--green);margin:0 0 6px;font-size:18px }
+.feature p { color:var(--muted);margin:0;font-size:14px }
+.symbol {
+ display:inline-grid;place-items:center;width:42px;height:42px;
+ background:#edf4ee;border-radius:13px;color:var(--emerald);
+ font-size:21px;margin-bottom:9px
+}
+.offline {
+ background:#e9efe6;border-radius:22px;padding:27px;
+ text-align:center
+}
+.offline h2 { color:var(--green);margin:0 0 8px }
+.offline p { color:#52665a;margin:0 }
+.download {
+ background:var(--green);color:white;text-align:center;
+ border-radius:24px;padding:40px 20px
+}
+.download h2 { color:#f0d89e;font-size:29px;margin:0 }
+.download p { color:#d5e0d7 }
+.download .btn { margin-top:10px;min-width:190px }
+footer {
+ background:#0c211b;color:#c3d0c4;
+ text-align:center;padding:25px 15px;font-size:13px
+}
+footer a { color:#f0d89e }
+@media(max-width:480px) {
+ .hero { padding-top:20px }
+ .hero-content { margin-top:38px }
+ .logo { width:125px;height:125px }
+ section { padding:48px 17px }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+ <nav class="nav">
+  <a class="brand" href="#">خُلاصة</a>
+  <a href="#about">عن التطبيق</a>
+ </nav>
+ <div class="hero-content">
+  <img class="logo" src="assets/icon.png" alt="أيقونة تطبيق خُلاصة">
+  <h1>خُلاصة</h1>
+  <p class="subtitle">موسوعتك الإسلامية التعليمية</p>
+  <p class="intro">
+   العلم النافع في مكان واحد، محتوى إسلامي مختصر ومنظم،
+   وواجهة عربية سهلة تساعدك على القراءة والتعلّم.
+  </p>
+  <div class="actions">
+   <a class="btn primary" href="https://github.com/GhayyathAI/Khulasa-Website/releases/download/latest/Khulasa.apk">
+    ↓ تنزيل التطبيق الآن
+   </a>
+   <a class="btn secondary" href="#about">اكتشف التطبيق</a>
+  </div>
+  <p class="note">تطبيق Android · يعمل دون اتصال بالإنترنت في محتواه المحلي</p>
+ </div>
+</header>
+
+<main>
+<section id="about">
+ <div class="section-title">
+  <h2>ماذا ستجد في خُلاصة؟</h2>
+  <p>أبواب معرفية إسلامية مرتبة في تطبيق واحد</p>
+ </div>
+ <div class="features">
+  <article class="feature"><div class="symbol">۞</div><h3>القرآن الكريم</h3><p>قراءة القرآن الكريم مع التفسير الميسر والتنقل بين السور والآيات.</p></article>
+  <article class="feature"><div class="symbol">◇</div><h3>العقيدة والتوحيد</h3><p>دروس تعليمية مختصرة في أصول العقيدة والتوحيد.</p></article>
+  <article class="feature"><div class="symbol">◈</div><h3>العبادات والفقه</h3><p>موضوعات تعليمية في العبادات وأحكام الفقه.</p></article>
+  <article class="feature"><div class="symbol">✧</div><h3>الأذكار والأدعية</h3><p>مجموعة من الأذكار والأدعية مع تنظيمها وعداد التكرار.</p></article>
+  <article class="feature"><div class="symbol">❖</div><h3>السنة النبوية</h3><p>أحاديث نبوية مع مصادرها وبيان درجاتها حيث تتوفر.</p></article>
+  <article class="feature"><div class="symbol">◉</div><h3>السيرة والأخلاق</h3><p>محطات من السيرة النبوية ودروس في الأخلاق والآداب.</p></article>
+ </div>
+</section>
+
+<section>
+ <div class="offline">
+  <h2>معك أينما كنت</h2>
+  <p>صُمم خُلاصة ليتيح الوصول إلى محتواه المحلي دون الحاجة إلى اتصال دائم بالإنترنت.</p>
+ </div>
+</section>
+
+<section id="download">
+ <div class="download">
+  <h2>ابدأ رحلتك مع خُلاصة</h2>
+  <p>حمّل التطبيق على هاتف Android واستكشف أبوابه التعليمية.</p>
+  <a class="btn primary" href="https://github.com/GhayyathAI/Khulasa-Website/releases/download/latest/Khulasa.apk">
+   <span>↓</span> تنزيل الآن
+  </a>
+  <p class="note">سيبدأ تنزيل أحدث إصدار منشور من التطبيق.</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <p>خُلاصة — موسوعتك الإسلامية التعليمية</p>
+ <p><a href="https://wa.me/967778480055">التواصل مع المطوّر عبر واتساب</a></p>
+ <p>جميع الحقوق محفوظة © خُلاصة</p>
+</footer>
+</body>
+</html>
